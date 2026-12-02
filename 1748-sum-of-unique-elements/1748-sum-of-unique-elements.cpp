@@ -7,7 +7,11 @@ public:
             map[ele]++;
         }
         int sum = 0;
-        for(pair<int,int> p: map){
+        // for(pair<int,int> p: map){
+        //     if(p.second == 1) sum += p.first;
+        // }
+
+        for(auto p: map){ // auto ->pair<int,int>
             if(p.second == 1) sum += p.first;
         }
         return sum;
