@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/Dilnawaj0786/DSA/tree/master/0575-distribute-candies) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Dilnawaj0786/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/Dilnawaj0786/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0648-replace-words](https://github.com/Dilnawaj0786/DSA/tree/master/0648-replace-words) |
 | [0654-maximum-binary-tree](https://github.com/Dilnawaj0786/DSA/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/Dilnawaj0786/DSA/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/Dilnawaj0786/DSA/tree/master/0682-baseball-game) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Dilnawaj0786/DSA/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/Dilnawaj0786/DSA/tree/master/0575-distribute-candies) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Dilnawaj0786/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0648-replace-words](https://github.com/Dilnawaj0786/DSA/tree/master/0648-replace-words) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Dilnawaj0786/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Dilnawaj0786/DSA/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Dilnawaj0786/DSA/tree/master/1338-reduce-array-size-to-the-half) |
@@ -672,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Dilnawaj0786/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0504-base-7](https://github.com/Dilnawaj0786/DSA/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/Dilnawaj0786/DSA/tree/master/0520-detect-capital) |
+| [0648-replace-words](https://github.com/Dilnawaj0786/DSA/tree/master/0648-replace-words) |
 | [0649-dota2-senate](https://github.com/Dilnawaj0786/DSA/tree/master/0649-dota2-senate) |
 | [0796-rotate-string](https://github.com/Dilnawaj0786/DSA/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/Dilnawaj0786/DSA/tree/master/0844-backspace-string-compare) |
@@ -796,6 +799,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Dilnawaj0786/DSA/tree/master/0014-longest-common-prefix) |
+| [0648-replace-words](https://github.com/Dilnawaj0786/DSA/tree/master/0648-replace-words) |
 ## String Matching
 |  |
 | ------- |
