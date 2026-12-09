@@ -1,20 +1,33 @@
 class Solution {
 public:
     vector<int> intersection(vector<int>& a, vector<int>& b) {
-        // method 2
-        unordered_map<int,int> map; // map of ele , frequency
-        for(int ele : a){
-            map[ele]++;
-        }
-        unordered_set<int> ans;
+        // method 3
+        unordered_set<int> set;
+        vector<int> ans;
+        for(int ele : a) set.insert(ele);
         for(int ele : b){
-            if(map.find(ele) != map.end()) ans.insert(ele);
+            if(set.contains(ele)){
+                ans.push_back(ele);
+                set.erase(ele);
+            } 
+            
         }
-        vector<int> x;
-        for(int ele : ans){
-            x.push_back(ele);
-        }
-        return x;
+        return ans;
+
+        // // method 2
+        // unordered_map<int,int> map; // map of ele , frequency
+        // for(int ele : a){
+        //     map[ele]++;
+        // }
+        // unordered_set<int> ans;
+        // for(int ele : b){
+        //     if(map.find(ele) != map.end()) ans.insert(ele);
+        // }
+        // vector<int> x;
+        // for(int ele : ans){
+        //     x.push_back(ele);
+        // }
+        // return x;
 
         // method 1
         // int n = a.size();
