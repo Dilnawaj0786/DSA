@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Dilnawaj0786/DSA/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/Dilnawaj0786/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Dilnawaj0786/DSA/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Dilnawaj0786/DSA/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/Dilnawaj0786/DSA/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Dilnawaj0786/DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Dilnawaj0786/DSA/tree/master/0078-subsets) |
@@ -928,6 +929,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Dilnawaj0786/DSA/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/Dilnawaj0786/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Dilnawaj0786/DSA/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/Dilnawaj0786/DSA/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/Dilnawaj0786/DSA/tree/master/0257-binary-tree-paths) |
@@ -1388,4 +1390,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Dilnawaj0786/DSA/tree/master/1201-ugly-number-iii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Dilnawaj0786/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
