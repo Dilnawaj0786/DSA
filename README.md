@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Dilnawaj0786/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/Dilnawaj0786/DSA/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/Dilnawaj0786/DSA/tree/master/0881-boats-to-save-people) |
+| [0890-find-and-replace-pattern](https://github.com/Dilnawaj0786/DSA/tree/master/0890-find-and-replace-pattern) |
 | [0905-sort-array-by-parity](https://github.com/Dilnawaj0786/DSA/tree/master/0905-sort-array-by-parity) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Dilnawaj0786/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0973-k-closest-points-to-origin](https://github.com/Dilnawaj0786/DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -421,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0648-replace-words](https://github.com/Dilnawaj0786/DSA/tree/master/0648-replace-words) |
 | [0819-most-common-word](https://github.com/Dilnawaj0786/DSA/tree/master/0819-most-common-word) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Dilnawaj0786/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0890-find-and-replace-pattern](https://github.com/Dilnawaj0786/DSA/tree/master/0890-find-and-replace-pattern) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Dilnawaj0786/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Dilnawaj0786/DSA/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Dilnawaj0786/DSA/tree/master/1338-reduce-array-size-to-the-half) |
@@ -738,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/Dilnawaj0786/DSA/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/Dilnawaj0786/DSA/tree/master/0844-backspace-string-compare) |
 | [0848-shifting-letters](https://github.com/Dilnawaj0786/DSA/tree/master/0848-shifting-letters) |
+| [0890-find-and-replace-pattern](https://github.com/Dilnawaj0786/DSA/tree/master/0890-find-and-replace-pattern) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Dilnawaj0786/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Dilnawaj0786/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Dilnawaj0786/DSA/tree/master/1021-remove-outermost-parentheses) |
