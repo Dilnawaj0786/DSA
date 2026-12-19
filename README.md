@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Dilnawaj0786/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Dilnawaj0786/DSA/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Dilnawaj0786/DSA/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/Dilnawaj0786/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Dilnawaj0786/DSA/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Dilnawaj0786/DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Dilnawaj0786/DSA/tree/master/0078-subsets) |
@@ -579,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Dilnawaj0786/DSA/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/Dilnawaj0786/DSA/tree/master/0055-jump-game) |
 | [0115-distinct-subsequences](https://github.com/Dilnawaj0786/DSA/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Dilnawaj0786/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Dilnawaj0786/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -677,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Dilnawaj0786/DSA/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/Dilnawaj0786/DSA/tree/master/0179-largest-number) |
 | [0455-assign-cookies](https://github.com/Dilnawaj0786/DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Dilnawaj0786/DSA/tree/master/0561-array-partition) |
