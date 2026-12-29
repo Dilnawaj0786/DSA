@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Dilnawaj0786/DSA/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/Dilnawaj0786/DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Dilnawaj0786/DSA/tree/master/0041-first-missing-positive) |
+| [0047-permutations-ii](https://github.com/Dilnawaj0786/DSA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Dilnawaj0786/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Dilnawaj0786/DSA/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Dilnawaj0786/DSA/tree/master/0051-n-queens) |
@@ -496,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Dilnawaj0786/DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Dilnawaj0786/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Dilnawaj0786/DSA/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Dilnawaj0786/DSA/tree/master/0088-merge-sorted-array) |
@@ -987,6 +989,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Dilnawaj0786/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Dilnawaj0786/DSA/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Dilnawaj0786/DSA/tree/master/0037-sudoku-solver) |
+| [0047-permutations-ii](https://github.com/Dilnawaj0786/DSA/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Dilnawaj0786/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Dilnawaj0786/DSA/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/Dilnawaj0786/DSA/tree/master/0113-path-sum-ii) |
